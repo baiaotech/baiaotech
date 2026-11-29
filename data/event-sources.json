@@ -1834,5 +1834,23 @@
     "state": "AL",
     "city": "Maceió",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Yeow Treinamentos Gamificados / Power BI II São Luís",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/power-bi-ii-do-intermediario-a-introducao-dax-presencial-sao-luis/3651365",
+    "enabled": true,
+    "state": "MA",
+    "city": "São Luís",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "BSides Global Community / BSides Fortaleza 2027",
+    "source_type": "generic-html",
+    "entry_url": "https://bsides.org/event/bsides-fortaleza-2/",
+    "enabled": true,
+    "state": "CE",
+    "city": "Fortaleza",
+    "fetch_mode": "http"
   }
 ]
