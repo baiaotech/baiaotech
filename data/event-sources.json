@@ -1852,5 +1852,14 @@
     "state": "CE",
     "city": "Fortaleza",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Unifametro / Do Código ao Dado",
+    "source_type": "generic-html",
+    "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLScFxw-N7gM35vKChUOgJcFPNN8i5Mh34zcBR3xW5hXKk0Xsbg/viewform",
+    "enabled": true,
+    "state": "CE",
+    "city": "Fortaleza",
+    "fetch_mode": "http"
   }
 ]
