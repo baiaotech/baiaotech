@@ -1861,5 +1861,41 @@
     "state": "CE",
     "city": "Fortaleza",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "PPGENF/UFPI / Oficina de Letramento Digital",
+    "source_type": "generic-html",
+    "entry_url": "https://www.even3.com.br/ia-seguranca-e-inovacao-no-sus-813630/",
+    "enabled": true,
+    "state": "PI",
+    "city": "Teresina",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "PoP-PB/RNP / Workshop de Tecnologias de Redes 2026",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/workshop-de-tecnologias-de-redes-do-pop-pb-rnp-2026/3668942",
+    "enabled": true,
+    "state": "PB",
+    "city": "Campina Grande",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "PPGEPS/UFPB / II Workshop Paraibano de Pesquisa e Inovação",
+    "source_type": "generic-html",
+    "entry_url": "https://www.ct.ufpb.br/ppgeps/eventos/ppgeps-ufpb-promove-o-ii-workshop-paraibano-de-pesquisa-e-inovacao-em-engenharia-de-producao/",
+    "enabled": true,
+    "state": "PB",
+    "city": "João Pessoa",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "IFAL Arapiraca / II Jornada de Tecnologia em Sistemas Biomédicos",
+    "source_type": "generic-html",
+    "entry_url": "https://www2.ifal.edu.br/campus/arapiraca/noticias/inscricoes-abertas-na-2a-jornada-academica-de-tecnologia-em-sistemas-biomedicos/",
+    "enabled": true,
+    "state": "AL",
+    "city": "Arapiraca",
+    "fetch_mode": "http"
   }
 ]
