@@ -1897,5 +1897,23 @@
     "state": "AL",
     "city": "Arapiraca",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "IMD/UFRN — 22º Encontro GruPy-RN",
+    "source_type": "generic-html",
+    "entry_url": "https://portal.imd.ufrn.br/portal/eventos/804/22%C2%BA-encontro-grupy-rn",
+    "enabled": true,
+    "state": "RN",
+    "city": "Natal",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "Sebrae/PB — INCODAY 2026",
+    "source_type": "generic-html",
+    "entry_url": "https://pb.loja.sebrae.com.br/incoday-2026-ev-986454",
+    "enabled": true,
+    "state": "PB",
+    "city": "Campina Grande",
+    "fetch_mode": "http"
   }
 ]
