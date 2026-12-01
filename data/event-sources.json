@@ -1874,7 +1874,7 @@
   {
     "source_name": "PoP-PB/RNP / Workshop de Tecnologias de Redes 2026",
     "source_type": "generic-html",
-    "entry_url": "https://www.sympla.com.br/evento/workshop-de-tecnologias-de-redes-do-pop-pb-rnp-2026/3668942",
+    "entry_url": "https://www.sympla.com.br/evento/workshop-de-tecnologias-de-redes-do-pop-pb-rnp-2026/3669699",
     "enabled": true,
     "state": "PB",
     "city": "Campina Grande",
@@ -1896,6 +1896,15 @@
     "enabled": true,
     "state": "AL",
     "city": "Arapiraca",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "IMD/UFRN — 22º Encontro GruPy-RN",
+    "source_type": "generic-html",
+    "entry_url": "https://portal.imd.ufrn.br/portal/eventos/804/22%C2%BA-encontro-grupy-rn",
+    "enabled": true,
+    "state": "RN",
+    "city": "Natal",
     "fetch_mode": "http"
   }
 ]
