@@ -1924,5 +1924,14 @@
     "state": "CE",
     "city": "Fortaleza",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "IFRN / Programação CONFEST-CONFEGE 2026",
+    "source_type": "generic-html",
+    "entry_url": "https://portal.ifrn.edu.br/campus/reitoria/noticias/ifrn-promove-mesas-e-oficinas-durante-a-confestconfege-2026/",
+    "enabled": true,
+    "state": "RN",
+    "city": "Natal",
+    "fetch_mode": "http"
   }
 ]
