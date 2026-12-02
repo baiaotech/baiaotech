@@ -1906,5 +1906,23 @@
     "state": "RN",
     "city": "Natal",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Fundação Demócrito Rocha / Fábrica de Programadores 2026",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/fabrica-de-programadores-2026-aprendendo-a-programar-com-games-e-ia/3666161",
+    "enabled": true,
+    "state": "CE",
+    "city": "Fortaleza",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "DTS Distribuidora / Configuração de Sistema de Incêndio Intelbras",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/configure-sistema-de-incendio-intelbras/3661212",
+    "enabled": true,
+    "state": "CE",
+    "city": "Fortaleza",
+    "fetch_mode": "http"
   }
 ]
