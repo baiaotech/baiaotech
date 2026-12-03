@@ -1933,5 +1933,23 @@
     "state": "RN",
     "city": "Natal",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Cloud User Group Natal / Meetup CI/CD na AWS",
+    "source_type": "generic-html",
+    "entry_url": "https://www.meetup.com/aws-user-group-natal-rn/events/317643564/",
+    "enabled": true,
+    "state": "RN",
+    "city": "Natal",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "Instituto Educacional Pedro Calmon / 2ª PC TEC 2026",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/2-pc-tec-feira-de-ciencias-tecnologia-e-robotica/3670424",
+    "enabled": true,
+    "state": "PB",
+    "city": "João Pessoa",
+    "fetch_mode": "http"
   }
 ]
