@@ -1933,5 +1933,14 @@
     "state": "RN",
     "city": "Natal",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Cloud User Group Natal / Meetup CI/CD na AWS",
+    "source_type": "generic-html",
+    "entry_url": "https://www.meetup.com/aws-user-group-natal-rn/events/317643564/",
+    "enabled": true,
+    "state": "RN",
+    "city": "Natal",
+    "fetch_mode": "http"
   }
 ]
