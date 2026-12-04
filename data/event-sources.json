@@ -1368,9 +1368,9 @@
     "fetch_mode": "http"
   },
   {
-    "source_name": "UFCA — WTICIFES 2027",
+    "source_name": "Congresso WTICIFES 2027",
     "source_type": "generic-html",
-    "entry_url": "https://www.ufca.edu.br/noticias/ufca-sedia-edicao-2027-do-congresso-de-tecnologia-da-informacao-e-da-comunicacao-das-instituicoes-de-ensino-superior-do-brasil/",
+    "entry_url": "https://wticifes.com.br/2027/",
     "enabled": true,
     "state": "CE",
     "city": "Juazeiro do Norte",
@@ -1950,6 +1950,51 @@
     "enabled": true,
     "state": "PB",
     "city": "João Pessoa",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "UNIFACS / Salvador Smart City Hack",
+    "source_type": "generic-html",
+    "entry_url": "https://www.even3.com.br/salvador-smart-city-hack-809546/",
+    "enabled": true,
+    "state": "BA",
+    "city": "Salvador",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "SpaceXSI / Grok Bot Hackathon Salvador",
+    "source_type": "generic-html",
+    "entry_url": "https://luma.com/b1zt7wiv",
+    "enabled": true,
+    "state": "BA",
+    "city": "Salvador",
+    "fetch_mode": "browser"
+  },
+  {
+    "source_name": "IFPE Campus Paulista / IFGEEK",
+    "source_type": "generic-html",
+    "entry_url": "https://www.even3.com.br/ifgeek-805643/",
+    "enabled": true,
+    "state": "PE",
+    "city": "Paulista",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "Televit Tecnologia Distribuidora / Redes para CFTV IP",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/jqe-instale-infraestrutura-de-redes-para-cftv-ip/3659828",
+    "enabled": true,
+    "state": "BA",
+    "city": "Jequié",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "H2i Distribuidor / IA aplicada a câmeras IP",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/treinamento-solucoes-i-a-aplicadas-a-cameras-ip/3666669",
+    "enabled": true,
+    "state": "BA",
+    "city": "Feira de Santana",
     "fetch_mode": "http"
   }
 ]
