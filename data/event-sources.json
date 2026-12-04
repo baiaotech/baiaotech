@@ -1368,9 +1368,9 @@
     "fetch_mode": "http"
   },
   {
-    "source_name": "UFCA — WTICIFES 2027",
+    "source_name": "Congresso WTICIFES 2027",
     "source_type": "generic-html",
-    "entry_url": "https://www.ufca.edu.br/noticias/ufca-sedia-edicao-2027-do-congresso-de-tecnologia-da-informacao-e-da-comunicacao-das-instituicoes-de-ensino-superior-do-brasil/",
+    "entry_url": "https://wticifes.com.br/2027/",
     "enabled": true,
     "state": "CE",
     "city": "Juazeiro do Norte",
