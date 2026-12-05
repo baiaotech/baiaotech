@@ -1996,5 +1996,23 @@
     "state": "BA",
     "city": "Feira de Santana",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Tech & Business / Even3",
+    "source_type": "generic-html",
+    "entry_url": "https://www.even3.com.br/techebusiness-815417/",
+    "enabled": true,
+    "state": "PE",
+    "city": "Recife",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "Elastic Recife User Group / Meetup",
+    "source_type": "generic-html",
+    "entry_url": "https://www.meetup.com/recife-elastic-fantastics/events/317688156/",
+    "enabled": true,
+    "state": "PE",
+    "city": "Recife",
+    "fetch_mode": "http"
   }
 ]
