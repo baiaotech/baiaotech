@@ -2014,5 +2014,23 @@
     "state": "PE",
     "city": "Recife",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "H2i Distribuidor / Casa Inteligente Salvador",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/treinamento-tecnico-casa-inteligente/3666683",
+    "enabled": true,
+    "state": "BA",
+    "city": "Salvador",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "UNIT e Porto Digital / Desafio CODAY 2026.2",
+    "source_type": "generic-html",
+    "entry_url": "https://www.even3.com.br/desafio-coday-2026-2/",
+    "enabled": true,
+    "state": "SE",
+    "city": "Aracaju",
+    "fetch_mode": "http"
   }
 ]
