@@ -2032,5 +2032,14 @@
     "state": "SE",
     "city": "Aracaju",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Zeki Tecnologia / Café do Futuro Salvador",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/cafe-do-futuro-salvador-4-edicao/3654562",
+    "enabled": true,
+    "state": "BA",
+    "city": "Salvador",
+    "fetch_mode": "http"
   }
 ]
