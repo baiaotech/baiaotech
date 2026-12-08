@@ -2050,5 +2050,14 @@
     "state": "PE",
     "city": "Caruaru",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Converto / Converto Lab",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/converto-lab/3677395",
+    "enabled": true,
+    "state": "CE",
+    "city": "Fortaleza",
+    "fetch_mode": "http"
   }
 ]
