@@ -2050,5 +2050,14 @@
     "state": "PE",
     "city": "Caruaru",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "Digital College / DigitalCamp Desenvolvedor de Produto com IA",
+    "source_type": "generic-html",
+    "entry_url": "https://www.sympla.com.br/evento/digitalcamp-desenvolvedor-de-produto-com-ia-sede-bezerra/3665567",
+    "enabled": true,
+    "state": "CE",
+    "city": "Fortaleza",
+    "fetch_mode": "http"
   }
 ]
