@@ -2086,5 +2086,59 @@
     "state": "CE",
     "city": "Fortaleza",
     "fetch_mode": "http"
+  },
+  {
+    "source_name": "ISP Meeting Business Petrolina",
+    "source_type": "generic-html",
+    "entry_url": "https://eventos.ispmeeting.com.br/eventos/isp-meeting-petrolina",
+    "enabled": true,
+    "state": "PE",
+    "city": "Petrolina",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "ISP Meeting Business Caruaru",
+    "source_type": "generic-html",
+    "entry_url": "https://eventos.ispmeeting.com.br/eventos/isp-meeting-caruaru",
+    "enabled": true,
+    "state": "PE",
+    "city": "Caruaru",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "ISP Meeting Business Imperatriz",
+    "source_type": "generic-html",
+    "entry_url": "https://eventos.ispmeeting.com.br/eventos/isp-meeting-imperatriz",
+    "enabled": true,
+    "state": "MA",
+    "city": "Imperatriz",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "ISP Meeting Business Juazeiro do Norte",
+    "source_type": "generic-html",
+    "entry_url": "https://eventos.ispmeeting.com.br/eventos/isp-meeting-juazeiro-do-norte",
+    "enabled": true,
+    "state": "CE",
+    "city": "Juazeiro do Norte",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "ISP Meeting Business Teixeira de Freitas",
+    "source_type": "generic-html",
+    "entry_url": "https://eventos.ispmeeting.com.br/eventos/isp-meeting-teixeira-de-freitas",
+    "enabled": true,
+    "state": "BA",
+    "city": "Teixeira de Freitas",
+    "fetch_mode": "http"
+  },
+  {
+    "source_name": "ISP Meeting Business Vitória da Conquista",
+    "source_type": "generic-html",
+    "entry_url": "https://eventos.ispmeeting.com.br/eventos/isp-meeting-vitoria-da-conquista",
+    "enabled": true,
+    "state": "BA",
+    "city": "Vitória da Conquista",
+    "fetch_mode": "http"
   }
 ]
